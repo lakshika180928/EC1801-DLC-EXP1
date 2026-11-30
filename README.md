@@ -76,6 +76,7 @@ o	F
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
+![image](https://github.com/lakshika180928/EC1801-DLC-EXP1/blob/main/Screenshot%202026-11-30%20211700.png)
  
 ### Expected Result
 The Boolean function
