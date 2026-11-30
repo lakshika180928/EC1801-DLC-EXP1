@@ -20,7 +20,7 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
-
+![image](https://github.com/lakshika180928/EC1801-DLC-EXP1/blob/main/Screenshot%202026-11-30%20211312.png)
 
 
 ## TestBench Program
