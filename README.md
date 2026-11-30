@@ -24,7 +24,7 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 
 ## TestBench Program
-
+![image](https://github.com/lakshika180928/EC1801-DLC-EXP1/blob/main/Screenshot%202026-11-30%20211401.png)
 
 
 
